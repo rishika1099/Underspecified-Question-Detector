@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/Underspecified-Question-Detector`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/Underspecified-Question-Detector).
+
 # The Ambiguity Detector
 
 A model that knows when a question cannot be answered as asked. Most QA systems answer
